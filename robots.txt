@@ -1,4 +1,28 @@
-Host: trubomer.github.io
-Sitemap: https://trubomer.github.io/sitemap.xml
-User-Agent: *
+User-agent: Yandex
 Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: YandexGPTBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://trubomer.github.io/sitemap.xml
